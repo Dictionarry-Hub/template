@@ -21,4 +21,4 @@ Template for creating your own Profilarr-compliant database (PCD).
 
 - [Profilarr Documentation](https://github.com/Dictionarry-Hub/profilarr)
 - [Schema Reference](https://github.com/Dictionarry-Hub/schema)
-- [Example Database](https://github.com/Dictionarry-Hub/db)
+- [Example Database](https://github.com/Dictionarry-Hub/database)
